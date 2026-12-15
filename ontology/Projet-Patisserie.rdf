@@ -1,0 +1,1306 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/user/ontologies/2026/11/untitled-ontology-10/"
+     xml:base="http://www.semanticweb.org/user/ontologies/2026/11/untitled-ontology-10/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:swrl="http://www.w3.org/2003/11/swrl#"
+     xmlns:swrla="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#"
+     xmlns:swrlb="http://www.w3.org/2003/11/swrlb#"
+     xmlns:patisserie="http://www.semanticweb.org/patisserie/ontology#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/patisserie/ontology"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotation properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled -->
+
+    <owl:AnnotationProperty rdf:about="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled"/>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#Allergène -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/patisserie/ontology#Allergène">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#label"/>
+    </owl:AnnotationProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#Ingrédient -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/patisserie/ontology#Ingrédient">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#label"/>
+    </owl:AnnotationProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#Occasion -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/patisserie/ontology#Occasion">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#label"/>
+    </owl:AnnotationProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#Personne -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/patisserie/ontology#Personne">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#label"/>
+    </owl:AnnotationProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#Produit_de_pâtisserie -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/patisserie/ontology#Produit_de_pâtisserie">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#label"/>
+    </owl:AnnotationProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#Recette -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/patisserie/ontology#Recette">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#label"/>
+    </owl:AnnotationProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#Région_tunisienne -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/patisserie/ontology#Région_tunisienne">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#label"/>
+    </owl:AnnotationProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#Technique_de_préparation -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/patisserie/ontology#Technique_de_préparation">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2000/01/rdf-schema#label"/>
+    </owl:AnnotationProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#aAllergene -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/patisserie/ontology#aAllergene">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/patisserie/ontology#estAllergeneDe"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/patisserie/ontology#Ingredient"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/patisserie/ontology#Allergene"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#aPourRecette -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/patisserie/ontology#aPourRecette">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/patisserie/ontology#estRecetteDe"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/patisserie/ontology#ProduitPatisserie"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/patisserie/ontology#Recette"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#aPourSpecialite -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/patisserie/ontology#aPourSpecialite">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/patisserie/ontology#specialiteDe"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#contientAllergene -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/patisserie/ontology#contientAllergene">
+        <owl:propertyChainAxiom rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/patisserie/ontology#contientIngredient"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/patisserie/ontology#aAllergene"/>
+        </owl:propertyChainAxiom>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#contientIngredient -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/patisserie/ontology#contientIngredient">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/patisserie/ontology#estIngredientDe"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/patisserie/ontology#ProduitPatisserie"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/patisserie/ontology#Ingredient"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#convientPour -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/patisserie/ontology#convientPour">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/patisserie/ontology#estOccasionPour"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/patisserie/ontology#ProduitPatisserie"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/patisserie/ontology#Occasion"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#estAllergeneDe -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/patisserie/ontology#estAllergeneDe"/>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#estIngredientDe -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/patisserie/ontology#estIngredientDe"/>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#estOccasionPour -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/patisserie/ontology#estOccasionPour"/>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#estRecetteDe -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/patisserie/ontology#estRecetteDe"/>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#estTechniqueUtiliseeDans -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/patisserie/ontology#estTechniqueUtiliseeDans">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/patisserie/ontology#utiliseTechnique"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#prepare -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/patisserie/ontology#prepare">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/patisserie/ontology#prepareePar"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#prepareePar -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/patisserie/ontology#prepareePar">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/patisserie/ontology#ProduitPatisserie"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/patisserie/ontology#Patissier"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#specialiteDe -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/patisserie/ontology#specialiteDe">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/patisserie/ontology#ProduitPatisserie"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/patisserie/ontology#RegionTunisienne"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#utiliseTechnique -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/patisserie/ontology#utiliseTechnique">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/patisserie/ontology#Recette"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/patisserie/ontology#TechniquePreparation"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#calories -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/patisserie/ontology#calories">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/patisserie/ontology#ProduitPatisserie"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#niveauDifficulte -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/patisserie/ontology#niveauDifficulte">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/patisserie/ontology#ProduitPatisserie"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#nomPatisserie -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/patisserie/ontology#nomPatisserie">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/patisserie/ontology#ProduitPatisserie"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#prix -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/patisserie/ontology#prix">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/patisserie/ontology#ProduitPatisserie"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#tempsPreparation -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/patisserie/ontology#tempsPreparation">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/patisserie/ontology#ProduitPatisserie"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#Allergene -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/patisserie/ontology#Allergene">
+        <patisserie:Allergène xml:lang="fr"></patisserie:Allergène>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#Arachide -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/patisserie/ontology#Arachide">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/patisserie/ontology#Allergene"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#Aromate -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/patisserie/ontology#Aromate">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/patisserie/ontology#Ingredient"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#Biscuit -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/patisserie/ontology#Biscuit">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/patisserie/ontology#ProduitPatisserie"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#Cereale -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/patisserie/ontology#Cereale">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/patisserie/ontology#Ingredient"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#Client -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/patisserie/ontology#Client">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/patisserie/ontology#Personne"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#Cuisson -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/patisserie/ontology#Cuisson">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/patisserie/ontology#TechniquePreparation"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#Decoration -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/patisserie/ontology#Decoration">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/patisserie/ontology#TechniquePreparation"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#Dessert -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/patisserie/ontology#Dessert">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/patisserie/ontology#ProduitPatisserie"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#Epice -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/patisserie/ontology#Epice">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/patisserie/ontology#Ingredient"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#Fete -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/patisserie/ontology#Fete">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/patisserie/ontology#Occasion"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#Fruit -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/patisserie/ontology#Fruit">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/patisserie/ontology#IngredientFruitSec"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#FruitsAcoque -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/patisserie/ontology#FruitsAcoque">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/patisserie/ontology#Allergene"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#Gateau -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/patisserie/ontology#Gateau">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/patisserie/ontology#ProduitPatisserie"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#Gluten -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/patisserie/ontology#Gluten">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/patisserie/ontology#Allergene"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#Ingredient -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/patisserie/ontology#Ingredient">
+        <patisserie:Ingrédient xml:lang="fr"></patisserie:Ingrédient>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#IngredientFruitSec -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/patisserie/ontology#IngredientFruitSec">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/patisserie/ontology#Ingredient"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#IngredientLaitier -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/patisserie/ontology#IngredientLaitier">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/patisserie/ontology#Ingredient"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#IngredientSucre -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/patisserie/ontology#IngredientSucre">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/patisserie/ontology#Ingredient"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#Lait -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/patisserie/ontology#Lait">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/patisserie/ontology#Allergene"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#Mariage -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/patisserie/ontology#Mariage">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/patisserie/ontology#Occasion"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#MatiereGrasse -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/patisserie/ontology#MatiereGrasse">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/patisserie/ontology#Ingredient"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#Melange -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/patisserie/ontology#Melange">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/patisserie/ontology#TechniquePreparation"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#Occasion -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/patisserie/ontology#Occasion"/>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#OccasionQuotidienne -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/patisserie/ontology#OccasionQuotidienne">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/patisserie/ontology#Occasion"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#Oeuf -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/patisserie/ontology#Oeuf">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/patisserie/ontology#Allergene"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#PatisserieAuxFruitsSecs -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/patisserie/ontology#PatisserieAuxFruitsSecs">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/patisserie/ontology#ProduitPatisserie"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/patisserie/ontology#contientIngredient"/>
+                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/patisserie/ontology#IngredientFruitSec"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/patisserie/ontology#ProduitPatisserie"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#PatisserieAvecAuMoinsDeuxIngredients -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/patisserie/ontology#PatisserieAvecAuMoinsDeuxIngredients">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/patisserie/ontology#ProduitPatisserie"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/patisserie/ontology#contientIngredient"/>
+                        <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2</owl:minQualifiedCardinality>
+                        <owl:onClass rdf:resource="http://www.semanticweb.org/patisserie/ontology#Ingredient"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/patisserie/ontology#ProduitPatisserie"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#PatisserieAvecGluten -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/patisserie/ontology#PatisserieAvecGluten">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/patisserie/ontology#ProduitPatisserie"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#PatisserieComposeeUniquementDeFruitsSecs -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/patisserie/ontology#PatisserieComposeeUniquementDeFruitsSecs">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/patisserie/ontology#ProduitPatisserie"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/patisserie/ontology#contientIngredient"/>
+                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/patisserie/ontology#IngredientFruitSec"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/patisserie/ontology#contientIngredient"/>
+                        <owl:allValuesFrom rdf:resource="http://www.semanticweb.org/patisserie/ontology#IngredientFruitSec"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/patisserie/ontology#ProduitPatisserie"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#PatisserieContenantFarine -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/patisserie/ontology#PatisserieContenantFarine">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/patisserie/ontology#ProduitPatisserie"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/patisserie/ontology#contientIngredient"/>
+                        <owl:hasValue rdf:resource="http://www.semanticweb.org/patisserie/ontology#Farine"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/patisserie/ontology#ProduitPatisserie"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#PatisserieFacile -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/patisserie/ontology#PatisserieFacile">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/patisserie/ontology#ProduitPatisserie"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/patisserie/ontology#niveauDifficulte"/>
+                        <owl:hasValue>Facile</owl:hasValue>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/patisserie/ontology#ProduitPatisserie"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#PatisserieTunisienne -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/patisserie/ontology#PatisserieTunisienne">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/patisserie/ontology#ProduitPatisserie"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#Patissier -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/patisserie/ontology#Patissier">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/patisserie/ontology#Personne"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#Personne -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/patisserie/ontology#Personne"/>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#Petrissage -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/patisserie/ontology#Petrissage">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/patisserie/ontology#TechniquePreparation"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#ProduitPatisserie -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/patisserie/ontology#ProduitPatisserie">
+        <patisserie:Produit_de_pâtisserie xml:lang="fr"></patisserie:Produit_de_pâtisserie>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#Ramadan -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/patisserie/ontology#Ramadan">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/patisserie/ontology#Occasion"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#Recette -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/patisserie/ontology#Recette"/>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#RegionCentre -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/patisserie/ontology#RegionCentre">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/patisserie/ontology#RegionTunisienne"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#RegionNord -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/patisserie/ontology#RegionNord">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/patisserie/ontology#RegionTunisienne"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#RegionSud -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/patisserie/ontology#RegionSud">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/patisserie/ontology#RegionTunisienne"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#RegionTunisienne -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/patisserie/ontology#RegionTunisienne">
+        <patisserie:Région_tunisienne xml:lang="fr"></patisserie:Région_tunisienne>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#Sesame -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/patisserie/ontology#Sesame">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/patisserie/ontology#Allergene"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#TechniquePreparation -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/patisserie/ontology#TechniquePreparation">
+        <patisserie:Technique_de_préparation xml:lang="fr"></patisserie:Technique_de_préparation>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#Viennoiserie -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/patisserie/ontology#Viennoiserie">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/patisserie/ontology#ProduitPatisserie"/>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#AllergeneLait -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/patisserie/ontology#AllergeneLait">
+        <rdf:type rdf:resource="http://www.semanticweb.org/patisserie/ontology#Lait"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#AllergeneOeuf -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/patisserie/ontology#AllergeneOeuf">
+        <rdf:type rdf:resource="http://www.semanticweb.org/patisserie/ontology#Oeuf"/>
+        <patisserie:aAllergene rdf:resource="http://www.semanticweb.org/patisserie/ontology#AllergeneOeuf"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#Amandes -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/patisserie/ontology#Amandes">
+        <rdf:type rdf:resource="http://www.semanticweb.org/patisserie/ontology#IngredientFruitSec"/>
+        <owl:differentFrom rdf:resource="http://www.semanticweb.org/patisserie/ontology#Farine"/>
+        <patisserie:aAllergene rdf:resource="http://www.semanticweb.org/patisserie/ontology#FruitsAcoque"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#Baklawa -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/patisserie/ontology#Baklawa">
+        <rdf:type rdf:resource="http://www.semanticweb.org/patisserie/ontology#PatisserieTunisienne"/>
+        <patisserie:aPourRecette rdf:resource="http://www.semanticweb.org/patisserie/ontology#RecetteBaklawa"/>
+        <patisserie:contientIngredient rdf:resource="http://www.semanticweb.org/patisserie/ontology#Amandes"/>
+        <patisserie:contientIngredient rdf:resource="http://www.semanticweb.org/patisserie/ontology#Beurre"/>
+        <patisserie:contientIngredient rdf:resource="http://www.semanticweb.org/patisserie/ontology#EauFleurOranger"/>
+        <patisserie:contientIngredient rdf:resource="http://www.semanticweb.org/patisserie/ontology#Farine"/>
+        <patisserie:contientIngredient rdf:resource="http://www.semanticweb.org/patisserie/ontology#Pistache"/>
+        <patisserie:contientIngredient rdf:resource="http://www.semanticweb.org/patisserie/ontology#Sucre"/>
+        <patisserie:convientPour rdf:resource="http://www.semanticweb.org/patisserie/ontology#OccasionFete"/>
+        <patisserie:convientPour rdf:resource="http://www.semanticweb.org/patisserie/ontology#OccasionRamadanBaklawa"/>
+        <patisserie:prepareePar rdf:resource="http://www.semanticweb.org/patisserie/ontology#PatissierBaklawa1"/>
+        <patisserie:specialiteDe rdf:resource="http://www.semanticweb.org/patisserie/ontology#Tunis"/>
+        <patisserie:calories rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">350</patisserie:calories>
+        <patisserie:niveauDifficulte>Moyen</patisserie:niveauDifficulte>
+        <patisserie:nomPatisserie>Baklawa</patisserie:nomPatisserie>
+        <patisserie:prix rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">2.500</patisserie:prix>
+        <patisserie:tempsPreparation rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">90</patisserie:tempsPreparation>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#Beurre -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/patisserie/ontology#Beurre">
+        <rdf:type rdf:resource="http://www.semanticweb.org/patisserie/ontology#MatiereGrasse"/>
+        <patisserie:aAllergene rdf:resource="http://www.semanticweb.org/patisserie/ontology#AllergeneLait"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#CuissonBaklawa -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/patisserie/ontology#CuissonBaklawa">
+        <rdf:type rdf:resource="http://www.semanticweb.org/patisserie/ontology#Cuisson"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#CuissonKaakWarka -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/patisserie/ontology#CuissonKaakWarka">
+        <rdf:type rdf:resource="http://www.semanticweb.org/patisserie/ontology#Cuisson"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#CuissonYoyo -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/patisserie/ontology#CuissonYoyo">
+        <rdf:type rdf:resource="http://www.semanticweb.org/patisserie/ontology#Cuisson"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#Dattes -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/patisserie/ontology#Dattes">
+        <rdf:type rdf:resource="http://www.semanticweb.org/patisserie/ontology#Fruit"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#EauFleurOranger -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/patisserie/ontology#EauFleurOranger">
+        <rdf:type rdf:resource="http://www.semanticweb.org/patisserie/ontology#Aromate"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#Farine -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/patisserie/ontology#Farine">
+        <rdf:type rdf:resource="http://www.semanticweb.org/patisserie/ontology#Cereale"/>
+        <owl:differentFrom rdf:resource="http://www.semanticweb.org/patisserie/ontology#Pistache"/>
+        <owl:differentFrom rdf:resource="http://www.semanticweb.org/patisserie/ontology#Sucre"/>
+        <patisserie:aAllergene rdf:resource="http://www.semanticweb.org/patisserie/ontology#Gluten"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#FruitsAcoque -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/patisserie/ontology#FruitsAcoque"/>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#Gluten -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/patisserie/ontology#Gluten">
+        <rdf:type rdf:resource="http://www.semanticweb.org/patisserie/ontology#Gluten"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#Huile -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/patisserie/ontology#Huile">
+        <rdf:type rdf:resource="http://www.semanticweb.org/patisserie/ontology#MatiereGrasse"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#KaakWarka -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/patisserie/ontology#KaakWarka">
+        <rdf:type rdf:resource="http://www.semanticweb.org/patisserie/ontology#PatisserieTunisienne"/>
+        <patisserie:aPourRecette rdf:resource="http://www.semanticweb.org/patisserie/ontology#RecetteKaakWarka"/>
+        <patisserie:contientIngredient rdf:resource="http://www.semanticweb.org/patisserie/ontology#Amandes"/>
+        <patisserie:contientIngredient rdf:resource="http://www.semanticweb.org/patisserie/ontology#Beurre"/>
+        <patisserie:contientIngredient rdf:resource="http://www.semanticweb.org/patisserie/ontology#EauFleurOranger"/>
+        <patisserie:contientIngredient rdf:resource="http://www.semanticweb.org/patisserie/ontology#Farine"/>
+        <patisserie:contientIngredient rdf:resource="http://www.semanticweb.org/patisserie/ontology#Sucre"/>
+        <patisserie:convientPour rdf:resource="http://www.semanticweb.org/patisserie/ontology#OccasionFete"/>
+        <patisserie:prepareePar rdf:resource="http://www.semanticweb.org/patisserie/ontology#PatissierKaakWarka1"/>
+        <patisserie:specialiteDe rdf:resource="http://www.semanticweb.org/patisserie/ontology#Zaghouan"/>
+        <patisserie:calories rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">280</patisserie:calories>
+        <patisserie:niveauDifficulte>Difficile</patisserie:niveauDifficulte>
+        <patisserie:nomPatisserie>Kaak Warka</patisserie:nomPatisserie>
+        <patisserie:prix rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1.500</patisserie:prix>
+        <patisserie:tempsPreparation rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">60</patisserie:tempsPreparation>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#MelangeIngredients -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/patisserie/ontology#MelangeIngredients"/>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#MelangeIngredientsBaklawa -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/patisserie/ontology#MelangeIngredientsBaklawa">
+        <rdf:type rdf:resource="http://www.semanticweb.org/patisserie/ontology#Melange"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#MelangeIngredientsKaakWarka -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/patisserie/ontology#MelangeIngredientsKaakWarka">
+        <rdf:type rdf:resource="http://www.semanticweb.org/patisserie/ontology#Melange"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#MelangeIngredientsYoyo -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/patisserie/ontology#MelangeIngredientsYoyo">
+        <rdf:type rdf:resource="http://www.semanticweb.org/patisserie/ontology#Melange"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#OccasionFete -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/patisserie/ontology#OccasionFete">
+        <rdf:type rdf:resource="http://www.semanticweb.org/patisserie/ontology#Fete"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#OccasionRamadanBaklawa -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/patisserie/ontology#OccasionRamadanBaklawa">
+        <rdf:type rdf:resource="http://www.semanticweb.org/patisserie/ontology#Ramadan"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#OccasionYoyo -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/patisserie/ontology#OccasionYoyo">
+        <rdf:type rdf:resource="http://www.semanticweb.org/patisserie/ontology#OccasionQuotidienne"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#Oeufs -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/patisserie/ontology#Oeufs">
+        <rdf:type rdf:resource="http://www.semanticweb.org/patisserie/ontology#Ingredient"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#PatissierBaklawa1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/patisserie/ontology#PatissierBaklawa1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/patisserie/ontology#Patissier"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#PatissierKaakWarka1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/patisserie/ontology#PatissierKaakWarka1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/patisserie/ontology#Patissier"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#PatissierYoyo1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/patisserie/ontology#PatissierYoyo1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/patisserie/ontology#Patissier"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#PetrissagePate -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/patisserie/ontology#PetrissagePate"/>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#PetrissagePateBaklawa -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/patisserie/ontology#PetrissagePateBaklawa">
+        <rdf:type rdf:resource="http://www.semanticweb.org/patisserie/ontology#Petrissage"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#PetrissagePateKaakWarka -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/patisserie/ontology#PetrissagePateKaakWarka">
+        <rdf:type rdf:resource="http://www.semanticweb.org/patisserie/ontology#Petrissage"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#PetrissagePateYoyo -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/patisserie/ontology#PetrissagePateYoyo">
+        <rdf:type rdf:resource="http://www.semanticweb.org/patisserie/ontology#Petrissage"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#Pistache -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/patisserie/ontology#Pistache">
+        <rdf:type rdf:resource="http://www.semanticweb.org/patisserie/ontology#IngredientFruitSec"/>
+        <patisserie:aAllergene rdf:resource="http://www.semanticweb.org/patisserie/ontology#FruitsAcoque"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#RecetteBaklawa -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/patisserie/ontology#RecetteBaklawa">
+        <rdf:type rdf:resource="http://www.semanticweb.org/patisserie/ontology#Recette"/>
+        <patisserie:utiliseTechnique rdf:resource="http://www.semanticweb.org/patisserie/ontology#CuissonBaklawa"/>
+        <patisserie:utiliseTechnique rdf:resource="http://www.semanticweb.org/patisserie/ontology#MelangeIngredientsBaklawa"/>
+        <patisserie:utiliseTechnique rdf:resource="http://www.semanticweb.org/patisserie/ontology#PetrissagePateBaklawa"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#RecetteKaakWarka -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/patisserie/ontology#RecetteKaakWarka">
+        <rdf:type rdf:resource="http://www.semanticweb.org/patisserie/ontology#Recette"/>
+        <patisserie:utiliseTechnique rdf:resource="http://www.semanticweb.org/patisserie/ontology#CuissonKaakWarka"/>
+        <patisserie:utiliseTechnique rdf:resource="http://www.semanticweb.org/patisserie/ontology#MelangeIngredientsKaakWarka"/>
+        <patisserie:utiliseTechnique rdf:resource="http://www.semanticweb.org/patisserie/ontology#PetrissagePateKaakWarka"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#RecetteYoyo -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/patisserie/ontology#RecetteYoyo">
+        <rdf:type rdf:resource="http://www.semanticweb.org/patisserie/ontology#Recette"/>
+        <patisserie:utiliseTechnique rdf:resource="http://www.semanticweb.org/patisserie/ontology#CuissonYoyo"/>
+        <patisserie:utiliseTechnique rdf:resource="http://www.semanticweb.org/patisserie/ontology#MelangeIngredientsYoyo"/>
+        <patisserie:utiliseTechnique rdf:resource="http://www.semanticweb.org/patisserie/ontology#PetrissagePateYoyo"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#Sucre -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/patisserie/ontology#Sucre">
+        <rdf:type rdf:resource="http://www.semanticweb.org/patisserie/ontology#IngredientSucre"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#Tunis -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/patisserie/ontology#Tunis">
+        <rdf:type rdf:resource="http://www.semanticweb.org/patisserie/ontology#RegionNord"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#UsageQuotidien -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/patisserie/ontology#UsageQuotidien"/>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#Yoyo -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/patisserie/ontology#Yoyo">
+        <rdf:type rdf:resource="http://www.semanticweb.org/patisserie/ontology#PatisserieTunisienne"/>
+        <patisserie:aPourRecette rdf:resource="http://www.semanticweb.org/patisserie/ontology#RecetteYoyo"/>
+        <patisserie:contientIngredient rdf:resource="http://www.semanticweb.org/patisserie/ontology#Farine"/>
+        <patisserie:contientIngredient rdf:resource="http://www.semanticweb.org/patisserie/ontology#Huile"/>
+        <patisserie:contientIngredient rdf:resource="http://www.semanticweb.org/patisserie/ontology#Oeufs"/>
+        <patisserie:contientIngredient rdf:resource="http://www.semanticweb.org/patisserie/ontology#Sucre"/>
+        <patisserie:convientPour rdf:resource="http://www.semanticweb.org/patisserie/ontology#OccasionYoyo"/>
+        <patisserie:prepareePar rdf:resource="http://www.semanticweb.org/patisserie/ontology#PatissierYoyo1"/>
+        <patisserie:specialiteDe rdf:resource="http://www.semanticweb.org/patisserie/ontology#Tunis"/>
+        <patisserie:calories rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">300</patisserie:calories>
+        <patisserie:niveauDifficulte>Facile</patisserie:niveauDifficulte>
+        <patisserie:nomPatisserie>Yoyo</patisserie:nomPatisserie>
+        <patisserie:prix rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.800</patisserie:prix>
+        <patisserie:tempsPreparation rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">45</patisserie:tempsPreparation>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/patisserie/ontology#Zaghouan -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/patisserie/ontology#Zaghouan">
+        <rdf:type rdf:resource="http://www.semanticweb.org/patisserie/ontology#RegionNord"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotations
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <rdf:Description rdf:about="http://www.semanticweb.org/patisserie/ontology#Occasion">
+        <patisserie:Occasion xml:lang="fr"></patisserie:Occasion>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/patisserie/ontology#Personne">
+        <patisserie:Personne xml:lang="fr"></patisserie:Personne>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/patisserie/ontology#Recette">
+        <patisserie:Recette xml:lang="fr"></patisserie:Recette>
+    </rdf:Description>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // General axioms
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/patisserie/ontology#Arachide"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/patisserie/ontology#FruitsAcoque"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/patisserie/ontology#Gluten"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/patisserie/ontology#Lait"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/patisserie/ontology#Oeuf"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/patisserie/ontology#Sesame"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/patisserie/ontology#RegionCentre"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/patisserie/ontology#RegionNord"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/patisserie/ontology#RegionSud"/>
+        </owl:members>
+    </rdf:Description>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Rules
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/untitled-ontology-10/p">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/untitled-ontology-10/o">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/untitled-ontology-10/i">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/user/ontologies/2026/11/untitled-ontology-10/a">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment></rdfs:comment>
+        <rdfs:label>S1</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/patisserie/ontology#PatisserieTunisienne"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/untitled-ontology-10/p"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/patisserie/ontology#convientPour"/>
+                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/untitled-ontology-10/p"/>
+                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/untitled-ontology-10/o"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/patisserie/ontology#Fete"/>
+                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/untitled-ontology-10/o"/>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/patisserie/ontology#Dessert"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/untitled-ontology-10/p"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment></rdfs:comment>
+        <rdfs:label>S3</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/patisserie/ontology#ProduitPatisserie"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/untitled-ontology-10/p"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/patisserie/ontology#contientIngredient"/>
+                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/untitled-ontology-10/p"/>
+                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/untitled-ontology-10/i"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/patisserie/ontology#aAllergene"/>
+                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/untitled-ontology-10/i"/>
+                                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/untitled-ontology-10/a"/>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                        <rdf:first>
+                                            <rdf:Description>
+                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                                                <swrl:classPredicate rdf:resource="http://www.semanticweb.org/patisserie/ontology#Gluten"/>
+                                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/untitled-ontology-10/a"/>
+                                            </rdf:Description>
+                                        </rdf:first>
+                                        <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                                    </rdf:Description>
+                                </rdf:rest>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/patisserie/ontology#PatisserieAvecGluten"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/user/ontologies/2026/11/untitled-ontology-10/p"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
